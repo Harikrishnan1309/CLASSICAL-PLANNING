@@ -1,5 +1,4 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# Algorithm or Steps Involved:
 
 ## Name : Harikrishnan P
 
@@ -7,6 +6,7 @@
 
 ## Date : 3.12.2026
 
+# Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
   <li>Define the goal state</li>
